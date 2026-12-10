@@ -13,20 +13,20 @@ EasyA+ is a study assistant platform designed to help students improve time mana
 
 | Sign In | My Courses | Course Selected |
 | :---: | :---: | :---: |
-| ![Sign In](screenshots/login.png) | ![My Courses](screenshots/courses-dashboard.png) | ![Course Selected](screenshots/courses-dashboard-selected.png) |
+| ![Sign In](login.jpeg) | ![My Courses](courses-dashboard.jpeg) | ![Course Selected](courses-dashboard-selected.jpeg) |
 
 | Course & Chapters | Flashcards (Question) | Flashcards (Answer & Rating) |
 | :---: | :---: | :---: |
-| ![Course Chapters](screenshots/course-chapters-overview.png) | ![Flashcards Question](screenshots/flashcards-question.png) | ![Flashcards Answer](screenshots/flashcards-answer-rating.png) |
+| ![Course Chapters](course-chapters-overview.jpeg) | ![Flashcards Question](flashcards-question.jpeg) | ![Flashcards Answer](flashcards-answer-rating.jpeg) |
 
 | Pomodoro Timer | AI Quiz Setup | AI Summary |
 | :---: | :---: | :---: |
-| ![Pomodoro Timer](screenshots/pomodoro-timer.png) | ![Quiz Setup](screenshots/quiz-setup.png) | ![AI Summary](screenshots/ai-summary-generate.png) |
+| ![Pomodoro Timer](pomodoro-timer.jpeg) | ![Quiz Setup](quiz-setup.jpeg) | ![AI Summary](ai-summary-generate.jpeg) |
 
 ## Try the Prototype (Scan QR Code)
 Scan the QR code below to open and experience the **EasyA+** prototype directly:
 
-![EasyA+ QR Code](screenshots/qr.png)
+![EasyA+ QR Code](EasyA+.png)
 
 ## Team Members
 - Abrar Ibrahim
