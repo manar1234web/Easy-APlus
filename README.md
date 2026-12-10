@@ -25,26 +25,17 @@ Models core entities and relationships including `User`, `STUDY_FILE`, `FILE_SUM
 <details>
 <summary>Click to expand or collapse Database Sample Data Tables (Users, Decks, Flashcards, Deck Mapping, Spaced Review, Quizzes & Pomodoro Sessions)</summary>
 
-* **Users Records (`user_id`, `username`, `email`, `password`, `created_at`):**
-  ![Users Records](jpg.%D8%AC%D8%AF%D9%88%D9%84%20%D8%A7%D8%AF%D8%AE%D8%A7%D9%84%20%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AE%D8%AF%D9%85)
+| Users Records | Study Decks Records | Flashcards Records |
+| :---: | :---: | :---: |
+| ![Users Records](%D8%AC%D8%AF%D9%88%D9%84%20%D8%A7%D8%AF%D8%AE%D8%A7%D9%84%20%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AE%D8%AF%D9%85.jpg) | ![Study Decks Records](%D8%A7%D9%86%D8%B4%D8%A7%D8%A1%20%D9%85%D9%85%D9%84%D9%81%D8%A7%D8%AA%20%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D8%AC%D9%8A%D8%A7%D8%AA.jpg) | ![Flashcards Records](%D8%A7%D8%AF%D8%AE%D8%A7%D9%84%20%D8%A7%D9%84%D8%A8%D8%B7%D8%A7%D9%82%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A%D8%A9.jpg) |
 
-* **Study Decks Records (`deck_id`, `user_id`, `deck_name`, `created_at`):**
-  ![Study Decks Records](jpg.%D8%A7%D9%86%D8%B4%D8%A7%D8%A1%20%D9%85%D9%85%D9%84%D9%81%D8%A7%D8%AA%20%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D8%AC%D9%8A%D8%A7%D8%AA)
+| Deck-to-Card Mapping | Spaced Repetition Schedule | Quiz Attempts & Scores |
+| :---: | :---: | :---: |
+| ![Deck-to-Card Mapping](%D8%B1%D8%A8%D8%B7%20%D8%A7%D9%84%D8%A8%D8%B7%D8%A7%D9%82%D8%A7%D8%AA%20%D8%A8%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%AA%D9%87%D8%A7.jpg) | ![Spaced Repetition Schedule](%D8%A7%D8%AF%D8%AE%D8%A7%D9%84%20%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA%20%D8%AC%D8%AF%D9%88%D9%84%D8%A9%20%D9%84%D9%84%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9.jpg) | ![Quiz Attempts Records](%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%B2.jpg) |
 
-* **Flashcards Records (`card_id`, `user_id`, `question`, `answer`, `created_at`):**
-  ![Flashcards Records](jpg.%D8%A7%D8%AF%D8%AE%D8%A7%D9%84%20%D8%A7%D9%84%D8%A8%D8%B7%D8%A7%D9%82%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A%D8%A9)
-
-* **Deck-to-Card Mapping Records (`id`, `deck_id`, `card_id`):**
-  ![Deck-to-Card Mapping](jpg.%D8%B1%D8%A8%D8%B7%20%D8%A7%D9%84%D8%A8%D8%B7%D8%A7%D9%82%D8%A7%D8%AA%20%D8%A8%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%AA%D9%87%D8%A7)
-
-* **Spaced Repetition Schedule Records (`review_id`, `user_id`, `card_id`, `next_review_date`, `difficulty`, `last_review_date`):**
-  ![Spaced Repetition Schedule](jpg.%D8%A7%D8%AF%D8%AE%D8%A7%D9%84%20%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA%20%D8%AC%D8%AF%D9%88%D9%84%D8%A9%20%D9%84%D9%84%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9)
-
-* **Quiz Attempts & Scores Records (`quiz_id`, `user_id`, `quiz_date`, `score`, `total_questions`, `completed`):**
-  ![Quiz Attempts Records](jpg.%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%B2)
-
-* **Pomodoro Sessions Records (`session_id`, `user_id`, `duration`, `session_date`, `status`):**
-  ![Pomodoro Sessions Records](jpg.%D8%AA%D9%82%D9%86%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A8%D9%88%D9%85%D9%88%D8%AF%D9%88%D8%B1)
+| Pomodoro Sessions | | |
+| :---: | :---: | :---: |
+| ![Pomodoro Sessions Records](%D8%AA%D9%82%D9%86%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A8%D9%88%D9%85%D9%88%D8%AF%D9%88%D8%B1.jpg) | | |
 
 </details>
 
